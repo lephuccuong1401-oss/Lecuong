@@ -1,0 +1,6 @@
+{
+  "name": "Algo-RPG Battle",
+  "description": "Đấu trường nhập vai nơi thuật toán và cấu trúc dữ liệu là vũ khí tối thượng của bạn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
